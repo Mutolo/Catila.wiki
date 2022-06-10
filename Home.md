@@ -9,6 +9,15 @@ Nesta condição faça  o seguinte:
 2. Clique no botão usar rede wi-fi;
 3. Escolha "Administrador";
 4. Abra Catila no seu dispositivo (para IOS depois do passo 3, leia o código  Qr em Catila PC);
-5. Aberto Catila no sue dispotivo, clique em conectar.
+5. Aberto Catila no sue dispotivo Android, clique em conectar.
 6. Leia o Código  QR em catila PC;
-7. 
+7. Para visualizar  a tela do seu PC e para acesso remoto, no menu de catila android, clique em apresentação e siga as instruções.
+
+### Meus dispositivos estão conectados via cabo Ethernet.
+1. Abra catila no seu computador;
+2. Clique em usar Ethernet;
+3. Escolha "Administrador";
+4. No computador outro computador:
+A) clique usar Ethernet;
+B) escolha "Convidado";
+C) e insira o Adm_id do computador Administrador. 
