@@ -30,6 +30,7 @@ C) e insira o Adm_id do computador Administrador.
 4. Conecte o seu Telemóvel a rede criada, onde a senha, é a que digitalizaste na primeira que abriu-se catila PC.
 ### Acesso Remoto e compartilhamento de tela PC para Telemóvel.
 1. No seu dispotivo móvel clique em apresentação  e siga as instruções.
+
 ###2. Controlo remoto (somente para android)
 A) clique na tela equivale ao botão  esquerdo do mouse;
 B) clique com dois dedos na tela equivale ao botão direito do mouse;
@@ -37,13 +38,23 @@ C) Deslizar na o dedo na tela equivale ao botão de rolagem do mouse.
 ### Compartilhando ficheiros no computador para outros dispositivos.
 1. No menu catila PC, clique em "Partilhar Ficheiro".
 2. Arraste largue o ficheiro que desejas compartilhar na aba selecionar ficheiros.
+![f](https://user-images.githubusercontent.com/51528212/173176043-a7115ead-40fd-4e02-bd04-0aa871f267ca.jpg)
+
+***
+
 ### Compartilhando ficheiros no Telemóvel para outros dispositivos
 1. No menu Catila clique em "Partilhar Ficheiros"
+![Screenshot_20220611-070420](https://user-images.githubusercontent.com/51528212/173176064-7cea9d98-c0f8-42d8-8490-7c20c05b1385.jpg)
+
 2. Selecione os ficheiros que deseja compartilhar.
 
 FAÇA UM DONATIVO PARA AJUDAR A MANTER O PROJECTO!
+
+***
 adaoguiomar@gmail.com 
+
+***
 WhatsApp: +244 992 533 935
-Facebook: 
-CATILA É DESENVOLVIDO POR ADÃO GUIOMAR LOPES MUTOLO. QUE RESERVA TODOS OS DIREITO AUTORAIS PARA SI.
+*** Facebook: 
+**** CATILA É DESENVOLVIDO POR ADÃO GUIOMAR LOPES MUTOLO. QUE RESERVA TODOS OS DIREITO AUTORAIS PARA SI.
 
