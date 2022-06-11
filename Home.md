@@ -43,8 +43,8 @@ C) Deslizar na o dedo na tela equivale ao botão de rolagem do mouse.
 ***
 
 ### Compartilhando ficheiros no Telemóvel para outros dispositivos
-1. No menu Catila clique em "Partilhar Ficheiros"
-![Screenshot_20220611-070420](https://user-images.githubusercontent.com/51528212/173176064-7cea9d98-c0f8-42d8-8490-7c20c05b1385.jpg)
+1. No menu Catila clique em "Partilhar  Ficheiro"
+![Screenshot_20220611-070420](https://user-images.githubusercontent.com/51528212/173176142-adf00bd3-ff6a-4761-add8-88fe7ba5be2e.jpg)
 
 2. Selecione os ficheiros que deseja compartilhar.
 
