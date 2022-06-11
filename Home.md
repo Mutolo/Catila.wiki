@@ -2,8 +2,9 @@
 ![Catila1](https://user-images.githubusercontent.com/51528212/173174995-36770294-f4ce-46a4-93b0-79de949cf58d.jpg)
 ### software  que permite transferência  de ficheiros entre computador e telemóveis, ambiente de trabalho remoto e compartilhamento  de tela.
 ## Como usar o Catila
-Para usar catila siga os passos abaixo:
-
+Assim que abrir catila no seu computador pela primeira vez, insira o seu nome e uma senha a sua escolha.
+Obs: o nome não  pode ter espaços e senha não  ter menos que oito dígitos ou caracteres.
+Siga os passos abaixo:
 ### 1. Os meus dispositivos (Desktop, mobile) já  estão  conectados na mesma rede wi-fi.
 Nesta condição faça  o seguinte:
 1. Abra Catila no seu computador; 
