@@ -51,6 +51,6 @@ C) Deslizar na o dedo na tela equivale ao botão de rolagem do mouse.
 FAÇA UM DONATIVO PARA AJUDAR A MANTER O PROJECTO!
 ### adaoguiomar@gmail.com 
 ### WhatsApp: +244 992 533 935.
-### Facebook: 
+### Facebook: https://www.facebook.com/Adaoguiomar
 CATILA É DESENVOLVIDO POR ADÃO GUIOMAR LOPES MUTOLO. QUE RESERVA TODOS OS DIREITO AUTORAIS PARA SI.
 
