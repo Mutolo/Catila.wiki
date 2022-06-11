@@ -1,25 +1,49 @@
-# Catila
+# CATILA
+![Catila1](https://user-images.githubusercontent.com/51528212/173174995-36770294-f4ce-46a4-93b0-79de949cf58d.jpg)
 ### software  que permite transferência  de ficheiros entre computador e telemóveis, ambiente de trabalho remoto e compartilhamento  de tela.
 ## Como usar o Catila
 Para usar catila siga os passos abaixo:
 
 ### 1. Os meus dispositivos (Desktop, mobile) já  estão  conectados na mesma rede wi-fi.
 Nesta condição faça  o seguinte:
-1.1. Abra Catila no seu computador; 
-1.2. Clique no botão usar rede wi-fi;
+1. Abra Catila no seu computador; 
+2 Clique no botão usar rede wi-fi;
 ![1 2](https://user-images.githubusercontent.com/51528212/173138395-62a2ba76-9164-4006-8193-88d6866bb78f.jpg)
-1.3. Escolha "Administrador";
+3. Escolha "Administrador";
 ![1 3](https://user-images.githubusercontent.com/51528212/173138688-d230ece1-1a76-432f-a19b-5329393ee104.jpg)
-1.4. Abra Catila no seu dispositivo (para IOS depois do passo 3, leia o código  Qr em Catila PC);
-1.5. Aberto Catila no sue dispotivo Android, clique em conectar.
-1.6. Leia o Código  QR em catila PC;
-1.7. Para visualizar  a tela do seu PC e para acesso remoto, no menu de catila android, clique em apresentação e siga as instruções.
-
+4. Abra Catila no seu dispositivo (para IOS depois do passo 3, leia o código  Qr em Catila PC);
+5. Aberto Catila no sue dispotivo Android, clique em conectar.
+6. Leia o Código  QR em catila PC;
 ### 2. Meus dispositivos estão conectados via cabo Ethernet.
 1. Abra catila no seu computador;
 2. Clique em usar Ethernet;
 3. Escolha "Administrador";
-4. No computador outro computador:
+4. No outro computador:
 A) clique usar Ethernet;
 B) escolha "Convidado";
 C) e insira o Adm_id do computador Administrador. 
+
+### Criar ponto de acesso wi-fi
+1. Abra catila no seu computador;
+2. Clique em criar ponto de acesso;
+3. Aceite a solicitação  de permissão;
+4. Conecte o seu Telemóvel a rede criada, onde a senha, é a que digitalizaste na primeira que abriu-se catila PC.
+### Acesso Remoto e compartilhamento de tela PC para Telemóvel.
+1. No seu dispotivo móvel clique em apresentação  e siga as instruções.
+###2. Controlo remoto (somente para android)
+A) clique na tela equivale ao botão  esquerdo do mouse;
+B) clique com dois dedos na tela equivale ao botão direito do mouse;
+C) Deslizar na o dedo na tela equivale ao botão de rolagem do mouse.
+### Compartilhando ficheiros no computador para outros dispositivos.
+1. No menu catila PC, clique em "Partilhar Ficheiro".
+2. Arraste largue o ficheiro que desejas compartilhar na aba selecionar ficheiros.
+### Compartilhando ficheiros no Telemóvel para outros dispositivos
+1. No menu Catila clique em "Partilhar Ficheiros"
+2. Selecione os ficheiros que deseja compartilhar.
+
+FAÇA UM DONATIVO PARA AJUDAR A MANTER O PROJECTO!
+adaoguiomar@gmail.com 
+WhatsApp: +244 992 533 935
+Facebook: 
+CATILA É DESENVOLVIDO POR ADÃO GUIOMAR LOPES MUTOLO. QUE RESERVA TODOS OS DIREITO AUTORAIS PARA SI.
+
