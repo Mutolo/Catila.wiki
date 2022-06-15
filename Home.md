@@ -10,7 +10,7 @@ Obs: o nome não  pode ter espaços e senha não  ter menos que oito dígitos ou
 Siga os passos abaixo:
 ### 1. Usar Wi-Fi.
 Nesta condição faça  o seguinte:
-1. Compartilhe o seu hotspot móvel  com o seu computador. Não precisa ativar os dados móvel;
+1. Compartilhe o seu hotspot móvel  com o seu computador. Não precisa activar os dados móvel;
 2. Abra Catila no seu computador; 
 3. Clique no botão usar rede wi-fi;
 ![1 2](https://user-images.githubusercontent.com/51528212/173138395-62a2ba76-9164-4006-8193-88d6866bb78f.jpg)
