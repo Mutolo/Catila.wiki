@@ -8,16 +8,17 @@
 Assim que abrir catila no seu computador pela primeira vez, insira o seu nome e uma senha a sua escolha.
 Obs: o nome não  pode ter espaços e senha não  ter menos que oito dígitos ou caracteres.
 Siga os passos abaixo:
-### 1. Os meus dispositivos (Desktop, mobile) já  estão  conectados na mesma rede wi-fi.
+### 1. Usar Wi-Fi.
 Nesta condição faça  o seguinte:
-1. Abra Catila no seu computador; 
-2 Clique no botão usar rede wi-fi;
+1. Compartilhe o seu hotspot móvel  com o seu computador;
+2. Abra Catila no seu computador; 
+3. Clique no botão usar rede wi-fi;
 ![1 2](https://user-images.githubusercontent.com/51528212/173138395-62a2ba76-9164-4006-8193-88d6866bb78f.jpg)
-3. Escolha "Administrador";
+4. Escolha "Administrador";
 ![1 3](https://user-images.githubusercontent.com/51528212/173138688-d230ece1-1a76-432f-a19b-5329393ee104.jpg)
-4. Abra Catila no seu dispositivo (para IOS depois do passo 3, leia o código  Qr em Catila PC);
-5. Aberto Catila no sue dispotivo Android, clique em conectar.
-6. Leia o Código  QR em catila PC;
+5. Abra Catila no seu dispositivo (para IOS depois do passo 3, leia o código  Qr em Catila PC);
+6. Aberto Catila no sue dispotivo Android, clique em conectar.
+7. Leia o Código  QR em catila PC;
 ### 2. Meus dispositivos estão conectados via cabo Ethernet.
 1. Abra catila no seu computador;
 2. Clique em usar Ethernet;
